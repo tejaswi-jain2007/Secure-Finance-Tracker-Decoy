@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- App Icon Background Disk -->
+    <path
+        android:fillColor="#080808"
+        android:pathData="M54,4 A50,50 0 1,1 53.9,4 Z" />
+
+    <!-- Subtle inner rim highlighting -->
+    <path
+        android:strokeColor="#252525"
+        android:strokeWidth="2"
+        android:pathData="M54,8 A46,46 0 1,1 53.9,8 Z" />
+
+    <!-- 12 o'clock primary tick -->
+    <path 
+        android:fillColor="#8AB4F8" 
+        android:pathData="M52,14 h4 v8 h-4 z" />
+    
+    <!-- 3, 6, 9 ticks -->
+    <path android:fillColor="#888888" android:pathData="M86,52 h8 v4 h-8 z" />
+    <path android:fillColor="#888888" android:pathData="M52,86 h4 v8 h-4 z" />
+    <path android:fillColor="#888888" android:pathData="M14,52 h8 v4 h-8 z" />
+
+    <!-- Hour Hand -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M54,54 L72,54" />
+
+    <!-- Minute Hand -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M54,54 L54,24" />
+
+    <!-- Second Hand (Sleek Google Blue) -->
+    <path
+        android:strokeColor="#8AB4F8"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,66 L54,16" />
+
+    <!-- Center Pivot Cap -->
+    <path
+        android:fillColor="#8AB4F8"
+        android:pathData="M54,50 A4,4 0 1,1 53.9,50 Z" />
+
+    <!-- Pivot Inner Hole -->
+    <path
+        android:fillColor="#080808"
+        android:pathData="M54,52.5 A1.5,1.5 0 1,1 53.9,52.5 Z" />
+</vector>

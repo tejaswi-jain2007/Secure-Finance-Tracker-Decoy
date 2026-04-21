@@ -1,0 +1,44 @@
+# Node
+node_modules/
+dist/
+build/
+.npm
+.eslintcache
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+.pytest_cache/
+
+# Android
+.gradle/
+build/
+captures/
+local.properties
+.externalNativeBuild
+.cxx
+*.keystore
+!debug.keystore
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Specifically NOT ignoring .db and .csv as requested by user
+#!*.db
+#!*.csv

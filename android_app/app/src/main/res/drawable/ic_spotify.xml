@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="256dp"
+    android:height="256dp"
+    android:viewportWidth="256"
+    android:viewportHeight="256">
+    <!-- Green background circle -->
+    <path
+        android:fillColor="#1DB954"
+        android:pathData="M0,0 C0,0 0,256 256,256 C256,256 256,0 0,0"/>
+    <!-- Spotify logo curves -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M61,128 Q61,75 114,75 Q167,75 167,128 Q167,181 114,181 Q61,181 61,128 Z"/>
+    <path
+        android:fillColor="#1DB954"
+        android:strokeColor="#1DB954"
+        android:strokeWidth="8"
+        android:strokeLineCap="round"
+        android:pathData="M95,105 Q130,85 160,105"/>
+    <path
+        android:fillColor="#1DB954"
+        android:strokeColor="#1DB954"
+        android:strokeWidth="8"
+        android:strokeLineCap="round"
+        android:pathData="M85,128 Q130,108 165,128"/>
+    <path
+        android:fillColor="#1DB954"
+        android:strokeColor="#1DB954"
+        android:strokeWidth="8"
+        android:strokeLineCap="round"
+        android:pathData="M95,151 Q130,171 160,151"/>
+</vector>
